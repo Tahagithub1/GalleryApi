@@ -48,7 +48,11 @@ class imageController extends Controller
 
             'outfit' => 'عکاسی پوشاک',
             'womens-fashion' => 'زنانه',
-            'kids-clothing' => 'کودک'
+            'kids-clothing' => 'کودک',
+
+            'farsh' => 'فرش',
+            'tablofarsh' => 'تابلو فرش'
+
 
         ];
 
